@@ -1,0 +1,157 @@
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+section {
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+nav a.active {
+  color: #FFC107;
+  border-bottom: 2px solid #FFC107;
+  transition: 0.3s;
+}
+
+section#contato{
+    background-color: #F5F5F5 !important;
+}
+ 
+
+#home {
+    /*imagem de fundo no home*/
+    background: 
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),    
+    url("../img/fundo\ do\ site.png") center center no-repeat;
+    display: block;
+    background-size: cover;
+}
+
+#home h1 {
+    color: #fff;
+}
+
+#home p {
+    color: #fff;
+}
+
+.scroll-btn {
+    margin-top: 30px;
+}
+
+.botao-nos-conheca {
+    background-color: #FFC107; 
+    color: #fff;
+}
+
+.botao-nos-conheca:hover {
+    background-color: #836305;
+    border-color: #FFC107;
+    color: #fff;
+}
+
+#btnprodutos{
+    background-color: #67b80a;
+    border-color: #2b4b07;
+    color: #fff;
+}
+
+#btnprodutos:hover{
+    background-color: #2b4b07;
+    border-color: #67b80a;
+    color: #fff;
+}
+
+nav.scrolled {
+    background-color: #333 !important;
+}
+
+/*Sobre*/
+#sobre{
+    background: 
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),    
+    url("../img/cozinheiro_sobre.png") center center no-repeat;
+    display: block;
+    background-size: cover;
+}
+
+p {
+    color: #333;
+    font-size: 120%;
+}
+
+h1 {
+    padding-bottom: 30px;
+    font-size: 3rem;
+}
+
+@media(max-width: 768px){
+
+    h1{
+        font-size: 2rem;
+        padding-bottom: 15px;
+}
+    p {
+        font-size: 1rem;
+    }
+}
+
+#btn_sobre{
+    background-color: #ec0909;
+    border-color: #8a0606;
+    color: #F5F5F5;
+}
+
+#btn_sobre:hover{
+    background-color: #8a0606;
+    border-color: #ec0909;
+    color: #F5F5F5;
+}
+/*Fim do sobre*/
+
+
+/*Contato*/
+#contato{
+    background-color: #f8f3e7;
+}
+/*fim Contato*/
+
+/*produtos*/
+#produtos{
+    background-color: #FFF8F0 !important;
+}
+/*fim produtos*/
+
+/*footer*/
+footer {
+    background-color: #2e1e0f;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer{
+    min-height: 100vh;
+}
+
+#btncontato{
+    background-color: #fff;
+    border-color: #000;
+    color: #000;
+}
+
+#btncontato:hover{
+    background-color: #666464;
+    border-color: #fff;
+    color: #fff;
+}
+/*fim footer*/

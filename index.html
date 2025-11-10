@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <a class="navbar-brand" href="#home"> <img src="img/logo amarela.png" alt="Logo-do-site" style="width: 50px; height: auto; margin-right: 10px;">Página inicial</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Alterna navegação">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="#sobre">Sobre</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#produtos">Produtos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contato">Contato</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!--section Home-->
+    <section id="home" class="d-flex">
+        <div class="container">
+            <h1>Hambúrguer Artesanal</h1>
+            <p>Bom preço e sabor delicioso unidos num só lugar!</p>
+
+            <a href="#sobre" class="btn scroll-btn botao-nos-conheca">Nos conheça</a>
+        </div>
+        
+        <script>
+  // Cria a condição: telas a partir de 769px (desktop)
+  const desktop = window.matchMedia("(min-width: 769px)");
+
+  function ajustarFonte(e) {
+    const titulo = document.querySelector("#home h1");
+    const texto = document.querySelector("#home p");
+
+    if (e.matches) {
+      // 👉 Se for desktop
+      titulo.style.fontSize = "4rem";
+      texto.style.fontSize = "1rem";
+    } else {
+      // 👉 Se for mobile (remove estilos inline → volta ao CSS padrão)
+      titulo.style.fontSize = "";
+      texto.style.fontSize = "";
+    }
+  }
+
+  // Executa ao carregar e quando redimensionar
+  ajustarFonte(desktop);
+  desktop.addEventListener("change", ajustarFonte);
+            </script>
+    </section>
+   
+    <!--section Sobre-->
+    <section id="sobre" class="d-flex">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 col-sm-12">
+                        <h1 style="color: #fff;">SOBRE A EMPRESA</h1>
+                                    <p style="color: antiquewhite;">Esta empresa nasceu em uma cozinha de avó, quando três de seus netos resolveram pedir aos seus pais a permissão para fazer a noite do hambúrguer. Os pais, intusiasmados com a ideia, não puderam dizer não. E logo naquela noite de sábado foi realizada a noite do hambúrguer, na qual as próprias crianças, entre 12 e 17 anos, cozinharam! Os adultos presentes, experimentando os hambúrguers, perceberam que tinha um sabor diferente... ora doce, ora levemente salgado... ora cremoso, ora crocante... ora picante, ora levemente ácido... e... pronto! Todos amaram! Dali em diante, todos os sábados as crianças cozinhavam com muita alegria e eufolia. Então, quando cresceram um pouco mais, resolveram abrir uma hamburgueria: Artesanal Burguers. Hoje, a mais famosa da região!</p>
+                                    <a href="#produtos" class="btn scroll-btn" id="btn_sobre">Produtos</a>
+
+                    </div>
+                </div>
+            </div>            
+    </section>
+
+
+    <!--section Produtos-->
+    <section id="produtos" class="d-flex bg-light">
+        <div class="container">
+            <h1 style="color: #000000;">Lanches</h1>
+            <p style="color: #000000;">Temos uma variedade enorme de lanches</p>
+            <div class="row">
+                <div class="col-md-4 col-sm-12">
+                    <div class="card" style="width: 18rem; background-color: #613e21;">
+                      <img src="img/lanche vegetariano.png" class="card-img-top" alt="lanche vegetariano">
+                        <div class="card-body">
+                          <p class="card-text" style="color: #ffffff">Este é um lanche vegetariano, com hambúrguer de soja.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-12">
+                    <div class="card" style="width: 18rem;">
+                      <img src="img/lanche de bacon.png" class="card-img-top" alt="lanche vegetariano">
+                        <div class="card-body">
+                          <p class="card-text" style="color: #272525">Este é um lanche repleto de bacon, salada e queijo, o famoso baconese-x.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-12">
+                    <div class="card" style="width: 18rem; background-color: #613e21;">
+                      <img src="img/lanche 3.png" class="card-img-top" alt="lanche vegetariano">
+                        <div class="card-body">
+                          <p class="card-text" style="color: #ffffff">Este é o Extra-burguer duplo, com um hambúrguer com a massa que vale por dois!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#contato" class="btn scroll-btn" id="btnprodutos">Contato</a>
+        </div>
+    </section>
+
+
+    <!--section Contato-->
+    <section id="contato" class="d-flex bg-light">
+        <div class="container">
+            <div class="row justify-content-md-center">
+                <div class="col-md-6 col-sm-12">
+                    <h1>Fale Conosco</h1>
+                    <form>
+                        <div class="form-group">
+                            <label for="txtemail">Endereço de e-mail</label>
+                            <input type="email" class="form-control" id="txtemail" placeholder="nome@exemplo.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="txtproblema">Assunto a tratar</label>
+                            <input type="text" class="form-control" id="txtproblema" placeholder="Digite o que queira tratar conosco">
+                        </div>
+                        <div class="form-group form-check">
+                            <input type="checkbox" class="form-check-input" id="chkemail">
+                            <label class="form-check-label" for="chkemail">Quer receber email?</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                    </form>
+                </div>
+            </div>
+            <a href="#home" class="btn scroll-btn" id="btncontato">Página inicial</a>
+        </div>
+    </section>
+
+    <!--rodapé-->
+    <footer>
+        <div class="row">
+            <div class="col-md-6 col-sm-12">
+                <h3 style="margin-bottom: 20px;">Integrantes</h3>
+                <img src="img/Gabriel.jpeg" alt="Gabriel" style="width: 50%; height: auto; border-radius: 20px; border: 3px solid #000000;">
+                <h5 style="margin-bottom: 30px;">Gabriel Luis</h5>
+
+                <img src="img/Gustavo.jpeg" alt="Gustavo" style="width: 67%; height: auto; border-radius: 20px; border: 3px solid #000000;">
+                <h5>Gustavo Hirayama</h5>
+            </div>
+            <div class="col-md-6 col-sm-12">
+                <h3 style="margin-bottom: 20px;">Redes sociais</h3>
+                <p><a href="https://www.instagram.com/">Instagram</a></p>
+                <p><a href="https://www.facebook.com">Facebook</a></p>
+                <p><a href="https://www.planalto.gov.br/ccivil_03/leis/l9610.htm">Direitos autorais</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/active.js"></script>
+</body>
+
+</html>
